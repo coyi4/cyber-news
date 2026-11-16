@@ -303,6 +303,17 @@ settings:
     - technobezz.com   # off-topic how-to content
     - techgraph.co   # stock quote pages
     - analyticsinsight.net   # stock-move recaps
+    # Auto-added 2026-11-16
+    - binance.com   # tokenized stock price pages
+    - coinmarketcap.com   # tokenized stock price pages
+    - media.unisba.ac.id   # scraped junk / spam pages
+    - tribune.com.pk   # off-topic search matches
+    - hanteonews.com   # off-topic K-pop content
+    - horseracingnation.com   # off-topic horse racing
+    - racingandsports.com.au   # off-topic horse racing
+    - morungexpress.com   # off-topic local news
+    - easyreadernews.com   # off-topic local news
+    - openingbelldailynews.com   # stock-move/earnings recaps
   exclude_publishers: []
 
 sources:
