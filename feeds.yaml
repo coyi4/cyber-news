@@ -314,6 +314,26 @@ settings:
     - morungexpress.com   # off-topic local news
     - easyreadernews.com   # off-topic local news
     - openingbelldailynews.com   # stock-move/earnings recaps
+    # Auto-added 2026-11-18
+    - dynamicbusiness.com   # off-topic business advice
+    - ceo.com.pl   # off-topic
+    - money.rediff.com   # off-topic
+    - thewellesleynews.com   # off-topic local news
+    - admiralmarkets.com   # stock-move/broker content
+    - stocktwits.com   # quote pages
+    - brisnet.com   # horse racing
+    - chosun.com   # off-topic sports
+    - thetrumpet.ng   # off-topic entertainment
+    - jen.jiji.com   # off-topic
+    - myjoyonline.com   # off-topic
+    - bioengineer.org   # off-topic
+    - defence-blog.com   # off-topic search match
+    - khabarpu.com   # off-topic
+    - news.alphastreet.com   # stock-move recaps
+    - minichart.com.sg   # republished earnings
+    - stupiddope.com   # off-topic
+    - stacker.com   # off-topic
+    - aicerts.ai   # listicles
   exclude_publishers: []
 
 sources:
