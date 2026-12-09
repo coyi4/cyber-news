@@ -334,6 +334,34 @@ settings:
     - stupiddope.com   # off-topic
     - stacker.com   # off-topic
     - aicerts.ai   # listicles
+    # Auto-added 2026-12-09
+    - newsbreak.com   # off-topic stock blurbs
+    - kalkine.com   # stock-move recaps
+    - lokmattimes.com   # off-topic Indian news
+    - nacionale.com   # SEO explainers
+    - cwibc.co.id   # scraped copies
+    - peradaban.id   # scraped copies
+    - demokratis.co.id   # scraped copies
+    - bsinews.id   # scraped copies
+    - suaragarut.id   # scraped copies
+    - limapagi.id   # scraped copies
+    - suaralandak.co.id   # scraped copies
+    - gadget.qoo10.co.id   # scraped copies
+    - weex.com   # crypto exchange price pages
+    - primexbt.com   # crypto exchange
+    - onebullex.com   # crypto exchange
+    - coincodex.com   # price predictions
+    - capefearinvestigative.com   # listicles
+    - gatorswire.usatoday.com   # ReliaQuest Bowl sports
+    - athlonsports.com   # ReliaQuest Bowl sports
+    - floridagators.com   # ReliaQuest Bowl sports
+    - wowt.com   # off-topic local sports
+    - ksnblocal4.com   # off-topic local sports
+    - ina.iq   # off-topic keyword match
+    - thefederal.com   # off-topic keyword match
+    - sarawaktribune.com   # off-topic keyword match
+    - oneindia.com   # off-topic news
+    - rsn.net.au   # off-topic sports
   exclude_publishers: []
 
 sources:
